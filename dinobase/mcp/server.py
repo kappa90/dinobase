@@ -7,7 +7,8 @@ import sys
 from typing import Annotated, Any
 
 from pydantic import Field
-from mcp.server.fastmcp import FastMCP
+from  mcp.server.mcpserver import MCPServer
+# from mcp.server.fastmcp import FastMCP
 
 from dinobase.annotations import AnnotationInput, RelationshipInput, apply_annotation, apply_relationship
 from dinobase.db import DinobaseDB
